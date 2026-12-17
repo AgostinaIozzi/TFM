@@ -50,8 +50,10 @@ All analysis is done in Python, with two scripts in [`code_and_data/`](code_and_
 |---|---|
 | `code_and_data/dta_analysis.py` | Acoustic-emission analysis of the raw AEwin `.DTA` files |
 | `code_and_data/crack_deformation.py` | Image analysis of the time-lapse photographs |
+| `code_and_data/crack_plots.py`, `real_colour.py`, `progress.py` | Modules used by `crack_deformation.py` (figures, real-colour views, progress bars) |
+| `code_and_data/gnuplot_export.py` | Module used by `dta_analysis.py --gnuplot` |
+| `code_and_data/dta_analysis.md`, `crack_deformation.md` | Short documentation of each script |
 | `code_and_data/2026-07-28.tar.gz` | Example of real data: the drying run of 28 July 2026 (stored with Git LFS) |
-| `docs/` | Short documentation of each script |
 | `presentations/poster.pdf` | Poster for the UBICS Day 2026 poster session (session postponed due to a weather alert; new date to be confirmed) |
 | `presentations/ae_presentation.pdf` | Group seminar, 9 October 2026: *Listening to drying clay: acoustic emission for monitoring desiccation cracking* |
 | `presentations/image_presentation.pdf` | Group seminar, 14 December 2026: *Following fractures: a visual approach to drying clay* |
@@ -89,7 +91,7 @@ python code_and_data/crack_deformation.py 2026-07-28 --output results_images
 
 (`crack_deformation.py` reads only the image files in the folder, so the `.DTA` file can stay next to the photographs.)
 
-Both scripts print a full list of options with `--help`. A short description of each script, its options, outputs and limitations is in [`docs/dta_analysis.md`](docs/dta_analysis.md) and [`docs/crack_deformation.md`](docs/crack_deformation.md).
+Both scripts print a full list of options with `--help`. A short description of each script, its options, outputs and limitations is in [`code_and_data/dta_analysis.md`](code_and_data/dta_analysis.md) and [`code_and_data/crack_deformation.md`](code_and_data/crack_deformation.md).
 
 ## Acknowledgements
 

@@ -1,5 +1,7 @@
 # Listening to drying clay: acoustic emission for monitoring desiccation cracking
 
+[![DOI](https://zenodo.org/badge/github/1244000849.svg)](https://doi.org/10.5281/zenodo.25336282)
+
 Master's thesis (provisional title), MSc in Physics of Complex Systems and Biophysics, Universitat de Barcelona. **Work in progress.**
 
 - **Author:** Agostina Iozzi Acosta
@@ -108,10 +110,10 @@ Licensing is described in the LICENSE files:
 ## Authorship, publication and DOI
 
 * Master's thesis, Universitat de Barcelona; not yet published. The results are preliminary.
-* DOI: to be added when the first release is archived on Zenodo.
+* DOI (all versions): [10.5281/zenodo.25336282](https://doi.org/10.5281/zenodo.25336282); version 1.0.0: [10.5281/zenodo.25336283](https://doi.org/10.5281/zenodo.25336283)
 * Author: Agostina Iozzi Acosta
    * ORCID: [0009-0004-6370-8601](https://orcid.org/0009-0004-6370-8601)
    * GitHub: [@AgostinaIozzi](https://github.com/AgostinaIozzi)
 * Supervisor: Eduard Vives, Functional Materials and Phase Transitions Group, Universitat de Barcelona
 
-If you use the code or the data, please cite this repository (and its DOI, once available). I would be glad to hear from you.
+If you use the code or the data, please cite it with its DOI. I would be glad to hear from you.
